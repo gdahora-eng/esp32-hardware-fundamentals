@@ -2,6 +2,7 @@
 # HC-SR04 Ultrasonic Sensor
 
 Reference datasheet: [HC-SR04 Datasheet (AllDatasheet)](https://www.alldatasheet.com/html-pdf/1132204/ETC2/HCSR04/227/2/HCSR04.html)
+                     [HC-SR04 examples (Projecthub.arduino.cc)](https://projecthub.arduino.cc/Isaac100/getting-started-with-the-hc-sr04-ultrasonic-sensor-7cabe1)
 
 ## How It Works
 

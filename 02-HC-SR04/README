@@ -1,1 +1,40 @@
 
+# HC-SR04 Ultrasonic Sensor
+
+Reference datasheet: [HC-SR04 Datasheet (AllDatasheet)](https://www.alldatasheet.com/html-pdf/1132204/ETC2/HCSR04/227/2/HCSR04.html)
+
+## How It Works
+
+The **HC-SR04** measures distances using ultrasonic waves (40 kHz, inaudible to the human ear) and the time-of-flight (echo) principle:
+
+1. The microcontroller sends a **10 µs** `HIGH` pulse to the **TRIG** pin (`INPUT`).
+2. The sensor emits an ultrasonic burst through the transmitter transducer (`T`).
+3. The wave reflects off an object and returns to the receiver transducer (`R`), while the **ECHO** pin (`OUTPUT`) stays `HIGH` for the duration corresponding to the returning echo.
+
+Because the sound travels **round-trip** (there and back), distance is calculated as:
+
+d = v x (Tf - T0) / 2
+
+* **Environmental conditions:** Temperature, humidity, and pressure change the speed of sound in air (about **343 m/s** at **20 °C**), affecting accuracy.
+* **Target surface:** Flat surfaces perpendicular to the sensor reflect sound best; angled, very small, or sound-absorbing objects can degrade readings.
+
+## Pins
+
+| Pin | Type | Function |
+| --- | --- | --- |
+| **VCC** | Power | **5 V DC** power supply. |
+| **TRIG** | Input (`INPUT`) | Receives the trigger pulse (10 µs) from the microcontroller. |
+| **ECHO** | Output (`OUTPUT`) | Indicates the echo duration until the signal returns. |
+| **GND** | Ground | Common ground reference (`0 V`). |
+
+## Specifications
+
+* **Operating voltage:** 5 V DC
+* **Operating current:** 15 mA
+* **Quiescent current:** less than 2 mA
+* **Measuring range:** 2 cm to 400 cm
+* **Resolution:** 0.3 cm
+* **Measuring / effective angle:** 30° (effective less than 15°)
+* **Trigger pulse width (TRIG):** 10 µs
+* **Dimensions:** 45 mm × 20 mm × 15 mm
+* **Weight:** ~10 g
